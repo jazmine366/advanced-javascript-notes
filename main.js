@@ -1,3 +1,6 @@
+// // Topics: 
+// // Closures, Currying, this keyword, Prototype, Prototype inheritance, Class, Iterables & Iterators, Generators
+
 // // 1) Lexical scoping: 
 // // JS decides where a variable can be used based on where the code is written.
 // // nested: have access to varibales in and out of the function
